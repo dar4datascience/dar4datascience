@@ -19,7 +19,7 @@ class DataEngineer:
         self.role = "Senior Data Engineer @ TeamStation"
         self.location = "🌎 Working with international clients"
         self.languages = ["Python", "R", "SQL", "JavaScript"]
-        self.current_focus = ["AWS Data Lakes", "AI-Powered BI", "Streaming Pipelines"]
+        self.current_focus = ["AWS Data Lakes", "Agentic AI Systems", "Data Privacy Engineering", "Zero Trust Cloud Security"]
         
     def say_hi(self):
         print("Thanks for dropping by! Let's build something awesome together 🚀")
@@ -107,22 +107,24 @@ me.say_hi()
 
 <div align="center">
 
-[![Curriculum-Vitae](https://github-readme-stats.vercel.app/api/pin/?username=dar4datascience&repo=Curriculum-Vitae&theme=tokyonight&hide_border=true)](https://github.com/dar4datascience/Curriculum-Vitae)
-[![Demo-Ingest-Repository](https://github-readme-stats.vercel.app/api/pin/?username=dar4datascience&repo=Demo-Ingest-Repository&theme=tokyonight&hide_border=true)](https://github.com/dar4datascience/Demo-Ingest-Repository)
+[![AI-POC](https://github-readme-stats.vercel.app/api/pin/?username=dar4datascience&repo=AI-POC&theme=tokyonight&hide_border=true)](https://github.com/dar4datascience/AI-POC)
+[![presidio-poc](https://github-readme-stats.vercel.app/api/pin/?username=dar4datascience&repo=presidio-poc&theme=tokyonight&hide_border=true)](https://github.com/dar4datascience/presidio-poc)
 
+[![Clouds-Against-Humanity](https://github-readme-stats.vercel.app/api/pin/?username=dar4datascience&repo=Clouds-Against-Humanity&theme=tokyonight&hide_border=true)](https://github.com/dar4datascience/Clouds-Against-Humanity)
 [![Local-LLM-4-MX-Bank-Statements](https://github-readme-stats.vercel.app/api/pin/?username=dar4datascience&repo=Local-LLM-4-MX-Bank-Statements&theme=tokyonight&hide_border=true)](https://github.com/dar4datascience/Local-LLM-4-MX-Bank-Statements)
-[![Quacky-DENUE](https://github-readme-stats.vercel.app/api/pin/?username=dar4datascience&repo=Quacky-DENUE&theme=tokyonight&hide_border=true)](https://github.com/dar4datascience/Quacky-DENUE)
 
 </div>
 
 ### 🎯 Notable Repositories
 
-- 🎓 **[Curriculum-Vitae](https://github.com/dar4datascience/Curriculum-Vitae)** - Automated CV generation with Quarto
-- 🗄️ **[Demo-Ingest-Repository](https://github.com/dar4datascience/Demo-Ingest-Repository)** - ChromaDB & DuckDB testing playground
+- 🕸️ **[AI-POC](https://github.com/dar4datascience/AI-POC)** - Hybrid agentic stack showcase: CrewAI, LangGraph & Google ADK side-by-side behind one FastAPI + React app, with SSE live event traces and Quarto docs
+- 🔐 **[presidio-poc](https://github.com/dar4datascience/presidio-poc)** - Cross-sector data privacy POC on Microsoft Presidio: PII de-identification for banking, marketing, logistics & healthcare with a LangGraph-orchestrated release gate before data reaches any external LLM
+- ☁️ **[Clouds-Against-Humanity](https://github.com/dar4datascience/Clouds-Against-Humanity)** - Learn cloud security by building it: Zero Trust homelab with OpenTofu, Spacelift, Doppler & Twingate — no public inbound ports, no bastion
 - 🤖 **[Local-LLM-4-MX-Bank-Statements](https://github.com/dar4datascience/Local-LLM-4-MX-Bank-Statements)** - Structured output extraction with Ollama
+- 🎓 **[Curriculum-Vitae](https://github.com/dar4datascience/Curriculum-Vitae)** - Automated CV generation with Quarto
 - 🦆 **[Quacky-DENUE](https://github.com/dar4datascience/Quacky-DENUE)** - Historical data ingestion with DuckDB
+- 🌐 **[dar4datascience.com](https://github.com/dar4datascience/dar4datascience.com)** - Personal site on Cloudflare Workers with an MCP endpoint
 - ✨ **[bslib_demo_shiny](https://github.com/dar4datascience/bslib_demo_shiny)** - Modern Shiny app demonstrations
-- 🚀 **[A-Shiny-App-X-ways-to-deploy-it](https://github.com/dar4datascience/A-Shiny-App-X-ways-to-deploy-it)** - Comprehensive deployment strategies
 
 ---
 
@@ -130,21 +132,23 @@ me.say_hi()
 
 ```yaml
 learning:
+  - Agentic AI orchestration (CrewAI, LangGraph, Google ADK)
+  - Zero Trust architecture & DevSecOps
+  - Data privacy engineering (PII de-identification at scale)
   - Advanced AWS data lake patterns
-  - LLM fine-tuning and prompt engineering
-  - Real-time streaming architectures
-  - AI-powered data quality frameworks
 
 building:
+  - Multi-framework agent pipelines with live observability
+  - Privacy-preserving LLM gateways with deterministic release gates
   - Medallion architecture implementations
   - Natural language to SQL interfaces
-  - Automated documentation systems
   - CI/CD pipelines for data workflows
 
 exploring:
+  - Human-in-the-loop agent guardrails
+  - Reversible anonymization & pseudonymization patterns
   - Vector databases for semantic search
-  - Automated data visualization generation
-  - Snowflake schema optimization techniques
+  - MCP servers and agent tooling
 ```
 
 ---
