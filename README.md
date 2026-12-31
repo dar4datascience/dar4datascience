@@ -28,7 +28,7 @@ me = DataEngineer()
 me.say_hi()
 ```
 
-💼 **Currently:** Building cutting-edge data infrastructure at **TeamStation** (May 2024 - Present)
+💼 **Currently:** Building cutting-edge data infrastructure at **TeamStation** (May 2025 - Present)
 - 🏗️ Architecting AWS data lakes from scratch with medallion architecture
 - 🔄 Streaming data pipelines with DMS, Glue, Step Functions & Lambda
 - 🤖 Integrating LLMs for natural language querying and automated visualizations
