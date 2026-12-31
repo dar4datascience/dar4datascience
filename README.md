@@ -110,7 +110,7 @@ me.say_hi()
 [![AI-POC](https://github-readme-stats.vercel.app/api/pin/?username=dar4datascience&repo=AI-POC&theme=tokyonight&hide_border=true)](https://github.com/dar4datascience/AI-POC)
 [![presidio-poc](https://github-readme-stats.vercel.app/api/pin/?username=dar4datascience&repo=presidio-poc&theme=tokyonight&hide_border=true)](https://github.com/dar4datascience/presidio-poc)
 
-[![Clouds-Against-Humanity](https://github-readme-stats.vercel.app/api/pin/?username=dar4datascience&repo=Clouds-Against-Humanity&theme=tokyonight&hide_border=true)](https://github.com/dar4datascience/Clouds-Against-Humanity)
+[![Curriculum-Vitae](https://github-readme-stats.vercel.app/api/pin/?username=dar4datascience&repo=Curriculum-Vitae&theme=tokyonight&hide_border=true)](https://github.com/dar4datascience/Curriculum-Vitae)
 [![Local-LLM-4-MX-Bank-Statements](https://github-readme-stats.vercel.app/api/pin/?username=dar4datascience&repo=Local-LLM-4-MX-Bank-Statements&theme=tokyonight&hide_border=true)](https://github.com/dar4datascience/Local-LLM-4-MX-Bank-Statements)
 
 </div>
@@ -119,7 +119,6 @@ me.say_hi()
 
 - 🕸️ **[AI-POC](https://github.com/dar4datascience/AI-POC)** - Hybrid agentic stack showcase: CrewAI, LangGraph & Google ADK side-by-side behind one FastAPI + React app, with SSE live event traces and Quarto docs
 - 🔐 **[presidio-poc](https://github.com/dar4datascience/presidio-poc)** - Cross-sector data privacy POC on Microsoft Presidio: PII de-identification for banking, marketing, logistics & healthcare with a LangGraph-orchestrated release gate before data reaches any external LLM
-- ☁️ **[Clouds-Against-Humanity](https://github.com/dar4datascience/Clouds-Against-Humanity)** - Learn cloud security by building it: Zero Trust homelab with OpenTofu, Spacelift, Doppler & Twingate — no public inbound ports, no bastion
 - 🤖 **[Local-LLM-4-MX-Bank-Statements](https://github.com/dar4datascience/Local-LLM-4-MX-Bank-Statements)** - Structured output extraction with Ollama
 - 🎓 **[Curriculum-Vitae](https://github.com/dar4datascience/Curriculum-Vitae)** - Automated CV generation with Quarto
 - 🦆 **[Quacky-DENUE](https://github.com/dar4datascience/Quacky-DENUE)** - Historical data ingestion with DuckDB
